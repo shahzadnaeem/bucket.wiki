@@ -3,7 +3,7 @@
 ## My Sites
 - [Svelte for Iman](https://shaz-svelte.surge.sh/#/)
 - [Iman's Links Original](https://imans-links.surge.sh/) - first attempt, sorry Iman!
-- [Svelte Kanban Demo](https://shaz-svelte-kanban.surge.sh/#/Kanban)
+- [Svelte Kanban Demo](https://shaz-svelte-kanban.surge.sh/#/Kanban) - with TailwindCSS
 - []()
 
 ## General
@@ -17,12 +17,14 @@
 - [Zoom](https://zoom.us/)
 
 ## Svelte
-
+- [Svelte Examples](https://svelte.dev/examples)
 - [Svelte Formly](https://documentation-svelte-formly.vercel.app/examples)
+- [.NET Core + Svelte](https://github.com/Kiho/aspcore-spa-cli/tree/master/samples/SviteSample)
 
 ## HTML/CSS/Design
 
-[speckyboy](https://speckyboy.com/creative-examples-css-grid-layouts/)
+- [speckyboy](https://speckyboy.com/creative-examples-css-grid-layouts/)
+- [TailwindCSS](https://github.com/tailwindlabs)
 
 ## Good Stuff - Science, Development etc
 [Jason Davies](https://www.jasondavies.com/poisson-disc/)
