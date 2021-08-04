@@ -45,6 +45,9 @@
 ## Good Stuff - Science, Development etc
 - [Jason Davies](https://www.jasondavies.com/poisson-disc/)
 - [Nigel Poulton - Docker](https://github.com/nigelpoulton/pluralsight-docker-CI)
+- [Brendan Gregg - Performance](https://www.brendangregg.com/blog/2021-06-15/bpf-internals.html) - one of many articles from his blog
+  - [BPF Internals - VM](https://events.static.linuxfound.org/sites/events/files/slides/bpf_collabsummit_2015feb20.pdf)
+  - [BPF Progamming](https://blogs.oracle.com/linux/post/bpf-in-depth-building-bpf-programs)
 
 ## Development Tools
 
