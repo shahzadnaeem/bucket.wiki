@@ -36,10 +36,11 @@
 - [Google Fonts](https://fonts.google.com/)
 - [Favicon Generator](https://favicon.io/)
 
-## Dev Tips
+## Dev Tips - Links not definitive on each subject!
 - [NPM Local Packages](https://www.stefanjudis.com/today-i-learned/npm-install-supports-local-packages/)
 - [PostgreSQL Cheat Sheet](https://www.postgresqltutorial.com/postgresql-cheat-sheet/)
 - [EF Core Data Annotations](https://www.entityframeworktutorial.net/code-first/stringlength-dataannotations-attribute-in-code-first.aspx)
+- [Kubernetes in Production](https://www.replex.io/blog/kubernetes-in-production)
 
 ## Good Stuff - Science, Development etc
 - [Jason Davies](https://www.jasondavies.com/poisson-disc/)
