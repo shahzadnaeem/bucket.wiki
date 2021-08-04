@@ -45,6 +45,7 @@
 ## Good Stuff - Science, Development etc
 - [Jason Davies](https://www.jasondavies.com/poisson-disc/)
 - [Programming Guide](https://programming.guide/random-point-within-circle.html)
+- [Development Certificates](https://github.com/FiloSottile/mkcert)
 - [Nigel Poulton - Docker](https://github.com/nigelpoulton/pluralsight-docker-CI)
 - Performance
   - [Brendan Gregg - BPF Internals](https://www.brendangregg.com/blog/2021-06-15/bpf-internals.html) - one of many articles from his blog
