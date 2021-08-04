@@ -4,12 +4,15 @@
 - [Svelte for Iman](https://shaz-svelte.surge.sh/#/)
 - [Iman's Links Original](https://imans-links.surge.sh/) - first attempt, sorry Iman!
 - [Svelte Kanban Demo](https://shaz-svelte-kanban.surge.sh/#/Kanban) - with TailwindCSS
-- []()
+- [SVG and HTML Drawing](https://shaz-svg.surge.sh/) - good and bad :)
+- [JS Thing!](https://shaz-tut.surge.sh/) - you don't have to look!
+- [Amazons Game](https://shaz-amazons.surge.sh/) - open source Amazons game, tweaked and freely available
+  - [Numberphile Episode](https://youtu.be/kjSOSeRZVNg)
 
 ## General
 - [LinkedIn](https://linkedin.com/)
-- Twitter(https://twitter.com/home)
-- Discord(https://discord.com)
+- [Twitter](https://twitter.com/home)
+- [Discord](https://discord.com)
 
 ## Online Meetings
 
