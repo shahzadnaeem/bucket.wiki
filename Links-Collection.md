@@ -9,6 +9,7 @@
 ## General
 - [LinkedIn](https://linkedin.com/)
 - Twitter(https://twitter.com/home)
+- Discord(https://discord.com)
 
 ## Online Meetings
 
@@ -18,6 +19,8 @@
 
 ## Svelte
 - [Svelte Examples](https://svelte.dev/examples)
+- [Svelte Tan Li Hau (lihautan) YouTube](https://www.youtube.com/channel/UCbmC3HP3FaAFdcZkui8YoMQ)
+- [Svelte Discord](https://discord.com/channels/457912077277855764/750401468569354431)
 - [Svelte Formly](https://documentation-svelte-formly.vercel.app/examples)
 - [Svelte Image Gallery](https://github.com/sjafferi/svelte-images)
   - [From here](https://sibta.in/projects)
@@ -28,10 +31,10 @@
 - [speckyboy](https://speckyboy.com/creative-examples-css-grid-layouts/)
 - [TailwindCSS](https://github.com/tailwindlabs)
 - [Google Fonts](https://fonts.google.com/)
+- [Favicon Generator](https://favicon.io/)
 
 ## Dev Tips
 - [NPM Local Packages](https://www.stefanjudis.com/today-i-learned/npm-install-supports-local-packages/)
-
 
 ## Good Stuff - Science, Development etc
 - [Jason Davies](https://www.jasondavies.com/poisson-disc/)
@@ -41,6 +44,9 @@
 - [GitHub](https://github.com/)
 - [GitLab](https://gitlab.com/)
 - [Surge](https://surge.sh/) - free static site hosting (limited bandwidth, but ok)
+
+## Education in Scotland
+- [OECD Curriculum for Excellence Review](https://www.oecd-ilibrary.org/sites/bf624417-en/index.html?itemId=/content/publication/bf624417-en)
 
 ## Personal - Controlled Access
 
