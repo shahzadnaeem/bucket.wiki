@@ -51,8 +51,11 @@
   - [BPF Progamming](https://blogs.oracle.com/linux/post/bpf-in-depth-building-bpf-programs)
   - [Windows Git Performance](https://shellbombs.github.io/Windows-Performance-Toolkit/)
 
-## Development Tools
+## Bugs I've Encountered
+- [Huge Boot Delay - dracut](https://bugzilla.redhat.com/show_bug.cgi?id=1976653#c4)
+- [OpenSSH Update Bug](https://www.reddit.com/r/archlinux/comments/lyazre/openssh_update_causes_problems/)
 
+## Development Tools
 - [GitHub](https://github.com/)
 - [GitLab](https://gitlab.com/)
 - [Surge](https://surge.sh/) - free static site hosting (limited bandwidth, but ok)
