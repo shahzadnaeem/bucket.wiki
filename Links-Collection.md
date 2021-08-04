@@ -38,6 +38,8 @@
 
 ## Dev Tips
 - [NPM Local Packages](https://www.stefanjudis.com/today-i-learned/npm-install-supports-local-packages/)
+- [PostgreSQL Cheat Sheet](https://www.postgresqltutorial.com/postgresql-cheat-sheet/)
+- [EF Core Data Annotations](https://www.entityframeworktutorial.net/code-first/stringlength-dataannotations-attribute-in-code-first.aspx)
 
 ## Good Stuff - Science, Development etc
 - [Jason Davies](https://www.jasondavies.com/poisson-disc/)
@@ -50,6 +52,9 @@
 
 ## Education in Scotland
 - [OECD Curriculum for Excellence Review](https://www.oecd-ilibrary.org/sites/bf624417-en/index.html?itemId=/content/publication/bf624417-en)
+
+## DIY etc
+- [Compound Mitre Saw Calculator](https://jansson.us/jcompound.html)
 
 ## Personal - Controlled Access
 
