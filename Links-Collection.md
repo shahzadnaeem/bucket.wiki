@@ -1,7 +1,14 @@
 # A Collection of Links
 
+## My Sites
+- [Svelte for Iman](https://shaz-svelte.surge.sh/#/)
+- [Iman's Links Original](https://imans-links.surge.sh/) - first attempt, sorry Iman!
+- [Svelte Kanban Demo](https://shaz-svelte-kanban.surge.sh/#/Kanban)
+- []()
+
 ## General
 - [LinkedIn](https://linkedin.com/)
+- Twitter(https://twitter.com/home)
 
 ## Online Meetings
 
@@ -13,9 +20,20 @@
 
 - [Svelte Formly](https://documentation-svelte-formly.vercel.app/examples)
 
+## HTML/CSS/Design
+
+[speckyboy](https://speckyboy.com/creative-examples-css-grid-layouts/)
+
+## Good Stuff - Science, Development etc
+[Jason Davies](https://www.jasondavies.com/poisson-disc/)
+
 ## Development Tools
 
 - [GitHub](https://github.com/)
 - [GitLab](https://gitlab.com/)
 - [Surge](https://surge.sh/) - free static site hosting (limited bandwidth, but ok)
+
+## Personal - Controlled Access
+
+- [Confluence Site](https://shaz-docs.atlassian.net/)
 
