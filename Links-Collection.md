@@ -19,15 +19,22 @@
 ## Svelte
 - [Svelte Examples](https://svelte.dev/examples)
 - [Svelte Formly](https://documentation-svelte-formly.vercel.app/examples)
+- [Svelte Image Gallery](https://github.com/sjafferi/svelte-images)
+  - [From here](https://sibta.in/projects)
 - [.NET Core + Svelte](https://github.com/Kiho/aspcore-spa-cli/tree/master/samples/SviteSample)
 
 ## HTML/CSS/Design
 
 - [speckyboy](https://speckyboy.com/creative-examples-css-grid-layouts/)
 - [TailwindCSS](https://github.com/tailwindlabs)
+- [Google Fonts](https://fonts.google.com/)
+
+## Dev Tips
+- [NPM Local Packages](https://www.stefanjudis.com/today-i-learned/npm-install-supports-local-packages/)
+
 
 ## Good Stuff - Science, Development etc
-[Jason Davies](https://www.jasondavies.com/poisson-disc/)
+- [Jason Davies](https://www.jasondavies.com/poisson-disc/)
 
 ## Development Tools
 
