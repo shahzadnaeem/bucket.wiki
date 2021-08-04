@@ -3,7 +3,7 @@
 ## My Sites
 - [Svelte for Iman](https://shaz-svelte.surge.sh/#/)
 - [Iman's Links Original](https://imans-links.surge.sh/) - first attempt, sorry Iman!
-- [Svelte Kanban Demo](https://shaz-svelte-kanban.surge.sh/#/Kanban) - with TailwindCSS
+- [Svelte Kanban Demo](https://shaz-svelte-kanban.surge.sh/#/Kanban) - with TailwindCSS. CSS Flexbox and Grid too
 - [SVG and HTML Drawing](https://shaz-svg.surge.sh/) - good and bad :)
 - [JS Thing!](https://shaz-tut.surge.sh/) - you don't have to look!
 - [Amazons Game](https://shaz-amazons.surge.sh/) - open source Amazons game, tweaked and freely available
